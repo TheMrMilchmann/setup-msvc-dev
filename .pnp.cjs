@@ -68,9 +68,9 @@ const RAW_RUNTIME_STATE =
           ["@octokit/core", "npm:7.0.8"],\
           ["@octokit/plugin-paginate-rest", "virtual:ef461bf9dfab992a4a8b83f9ce47645137d062a7625083f049f0c085c76a8b070d30fe1eff90fd4d4f8d4d341f24a103d1790978c3b570c60c21fbc333180f3f#npm:14.0.0"],\
           ["@octokit/plugin-rest-endpoint-methods", "virtual:ef461bf9dfab992a4a8b83f9ce47645137d062a7625083f049f0c085c76a8b070d30fe1eff90fd4d4f8d4d341f24a103d1790978c3b570c60c21fbc333180f3f#npm:17.0.0"],\
-          ["@octokit/request", "npm:10.0.16"],\
+          ["@octokit/request", "npm:10.0.19"],\
           ["@octokit/request-error", "npm:7.1.2"],\
-          ["undici", "npm:6.29.1"]\
+          ["undici", "npm:6.29.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -81,7 +81,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@actions/http-client", "npm:3.0.2"],\
           ["tunnel", "npm:0.0.6"],\
-          ["undici", "npm:6.29.1"]\
+          ["undici", "npm:6.29.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -90,7 +90,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@actions/http-client", "npm:4.0.1"],\
           ["tunnel", "npm:0.0.6"],\
-          ["undici", "npm:6.29.1"]\
+          ["undici", "npm:6.29.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -130,7 +130,7 @@ const RAW_RUNTIME_STATE =
           ["@octokit/auth-token", "npm:6.0.0"],\
           ["@octokit/core", "npm:7.0.8"],\
           ["@octokit/graphql", "npm:9.0.6"],\
-          ["@octokit/request", "npm:10.0.16"],\
+          ["@octokit/request", "npm:10.0.19"],\
           ["@octokit/request-error", "npm:7.1.2"],\
           ["@octokit/types", "npm:18.0.0"],\
           ["before-after-hook", "npm:4.0.0"],\
@@ -155,7 +155,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@octokit-graphql-npm-9.0.6-ae616e67d8-df6d11659e.zip/node_modules/@octokit/graphql/",\
         "packageDependencies": [\
           ["@octokit/graphql", "npm:9.0.6"],\
-          ["@octokit/request", "npm:10.0.16"],\
+          ["@octokit/request", "npm:10.0.19"],\
           ["@octokit/types", "npm:18.0.0"],\
           ["universal-user-agent", "npm:7.0.3"]\
         ],\
@@ -225,15 +225,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@octokit/request", [\
-      ["npm:10.0.16", {\
-        "packageLocation": "./.yarn/cache/@octokit-request-npm-10.0.16-3fa1d41fd5-806f953a26.zip/node_modules/@octokit/request/",\
+      ["npm:10.0.19", {\
+        "packageLocation": "./.yarn/cache/@octokit-request-npm-10.0.19-a4a68e873f-36be0b19b6.zip/node_modules/@octokit/request/",\
         "packageDependencies": [\
           ["@octokit/endpoint", "npm:11.0.6"],\
-          ["@octokit/request", "npm:10.0.16"],\
+          ["@octokit/request", "npm:10.0.19"],\
           ["@octokit/request-error", "npm:7.1.2"],\
           ["@octokit/types", "npm:18.0.0"],\
           ["content-type", "npm:3.1.1"],\
-          ["json-with-bigint", "npm:3.5.12"],\
+          ["json-with-bigint", "npm:3.5.13"],\
           ["universal-user-agent", "npm:7.0.3"]\
         ],\
         "linkType": "HARD"\
@@ -382,10 +382,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["json-with-bigint", [\
-      ["npm:3.5.12", {\
-        "packageLocation": "./.yarn/cache/json-with-bigint-npm-3.5.12-72f61528c0-096a98e435.zip/node_modules/json-with-bigint/",\
+      ["npm:3.5.13", {\
+        "packageLocation": "./.yarn/cache/json-with-bigint-npm-3.5.13-b0202e6d53-f0c0c30f0e.zip/node_modules/json-with-bigint/",\
         "packageDependencies": [\
-          ["json-with-bigint", "npm:3.5.12"]\
+          ["json-with-bigint", "npm:3.5.13"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -422,7 +422,7 @@ const RAW_RUNTIME_STATE =
           ["semver", "npm:7.8.6"],\
           ["tar", "npm:7.5.24"],\
           ["tinyglobby", "npm:0.2.17"],\
-          ["undici", "npm:8.14.0"],\
+          ["undici", "npm:8.14.1"],\
           ["which", "npm:7.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -523,17 +523,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["undici", [\
-      ["npm:6.29.1", {\
-        "packageLocation": "./.yarn/cache/undici-npm-6.29.1-78d25c49fa-92acb64ec1.zip/node_modules/undici/",\
+      ["npm:6.29.2", {\
+        "packageLocation": "./.yarn/cache/undici-npm-6.29.2-63cf53c570-f52f546a5d.zip/node_modules/undici/",\
         "packageDependencies": [\
-          ["undici", "npm:6.29.1"]\
+          ["undici", "npm:6.29.2"]\
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:8.14.0", {\
-        "packageLocation": "./.yarn/cache/undici-npm-8.14.0-b6c1a3197f-f4b3f60470.zip/node_modules/undici/",\
+      ["npm:8.14.1", {\
+        "packageLocation": "./.yarn/cache/undici-npm-8.14.1-d22a70e0f6-1a45107ebb.zip/node_modules/undici/",\
         "packageDependencies": [\
-          ["undici", "npm:8.14.0"]\
+          ["undici", "npm:8.14.1"]\
         ],\
         "linkType": "HARD"\
       }]\
