@@ -205,13 +205,13 @@ __metadata:
   linkType: hard
 
 "@vercel/ncc@npm:^0.45.0":
-  version: 0.45.0
-  resolution: "@vercel/ncc@npm:0.45.0"
+  version: 0.45.1
+  resolution: "@vercel/ncc@npm:0.45.1"
   dependencies:
     node-gyp: "npm:latest"
   bin:
     ncc: dist/ncc/cli.js
-  checksum: 10/51f6be140dc24e7b685cca6cce02098ff31d642263d053eaf6387b53456d120f390d0683b4ae63249f323207d40508ae0da2138b4b630c5ce6565a9d4d5ebf79
+  checksum: 10/ac5c07463c92c415fc23f826263164ee25bda5f148f80e6a80e0d575a67c89b6553bf7ff58e38da142a60df51fba48cfec148b43f2d1a52372dbf2ee8a5f4e5b
   languageName: node
   linkType: hard
 
