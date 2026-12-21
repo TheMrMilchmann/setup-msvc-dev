@@ -382,7 +382,7 @@ const RAW_RUNTIME_STATE =
           ["nopt", "npm:10.0.1"],\
           ["proc-log", "npm:7.0.0"],\
           ["semver", "npm:7.8.6"],\
-          ["tar", "npm:8.1.8"],\
+          ["tar", "npm:8.1.10"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["undici", "npm:8.14.1"],\
           ["which", "npm:7.0.0"]\
@@ -442,10 +442,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["tar", [\
-      ["npm:8.1.8", {\
-        "packageLocation": "./.yarn/cache/tar-npm-8.1.8-3bbf308d6a-4ab2a73c7f.zip/node_modules/tar/",\
+      ["npm:8.1.10", {\
+        "packageLocation": "./.yarn/cache/tar-npm-8.1.10-08c77ab22b-08634b473b.zip/node_modules/tar/",\
         "packageDependencies": [\
-          ["tar", "npm:8.1.8"]\
+          ["tar", "npm:8.1.10"]\
         ],\
         "linkType": "HARD"\
       }]\
